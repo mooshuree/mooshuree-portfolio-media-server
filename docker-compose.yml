@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  media:
+    build: .
+    restart: unless-stopped
+
+    volumes:
+      - /home/ubuntu/mooshuree-portfolio/videos:/root/mooshuree-portfolio/videos:ro
