@@ -6,4 +6,8 @@ services:
     restart: unless-stopped
 
     volumes:
-      - /home/ubuntu/mooshuree-portfolio/videos:/root/mooshuree-portfolio/videos:ro
+      - /home/ubuntu/mooshuree-portfolio/videos:/root/mooshuree-portfolio/videos
+
+    environment:
+      UPLOAD_API_KEY: ${UPLOAD_API_KEY:-}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-}
